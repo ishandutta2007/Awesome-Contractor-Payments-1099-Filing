@@ -1,7 +1,7 @@
 # Awesome-Contractor-Payments-1099-Filing
 # Awesome-Contractor-Payments-1099-Filing
 
-# Top Contractor Payments & 1099 Filing Ecosystem
+## Top Contractor Payments & 1099 Filing Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Global Payouts, W-9/W-8 Collection & Self-Hosted Payment Reconciliation*  
