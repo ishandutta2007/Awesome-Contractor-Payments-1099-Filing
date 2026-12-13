@@ -1,27 +1,39 @@
-# Awesome-Contractor-Payments-1099-Filing
-# Awesome-Contractor-Payments-1099-Filing
+![Awesome Contractor Payments & 1099 Filing Banner](assets/banner.svg)
 
-## Top Contractor Payments & 1099 Filing Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Global Payouts, W-9/W-8 Collection & Self-Hosted Payment Reconciliation*  
-**Last updated: March 2026**
+# 💸 Awesome Contractor Payments & 1099 Filing
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Contractor Payments & 1099 Filing**. These tools help organizations pay independent contractors and stay compliant with US tax reporting—covering everything from all-in-one platforms that handle payments, W-9 collection, and 1099-NEC e-filing to open-source pipelines that reconcile payment data before forms are mailed.
+> **Curated list of the best SaaS contractor payment platforms, 1099-NEC e-filing tools, global payout rails, W-9/W-8 tax compliance software, and open-source payment reconciliation projects.**  
+> *Last updated: December 2026*
 
-**Examples** include Gusto, Deel, Remote, Plane, Wingspan, and QuickBooks Contractor Payments (the category leaders).
+This repository tracks notable **SaaS platforms** and **open-source projects** for **independent contractor payments, 1099-NEC e-filing, and US/global tax compliance**. Whether you are a startup paying your first 1099 freelancer, a finance team auditing year-end payout ledgers, or an enterprise managing international contractors across 150+ countries, this guide helps you compare pricing, free tier limits, company scale, and self-hosted alternatives.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted payment reconciliation, open-source 1099 correction pipelines, and community-driven tax evidence tooling—ideal for finance teams seeking to audit payment data before filing or avoid per-contractor fees on domestic payouts. The open-source landscape is genuinely thin for **full payment rails** (which require money transmitter licenses), but functional for **reconciliation and evidence generation**: **1099_reconciliation_pipeline** automates correction file generation , and **ClawQL** provides a tax evidence pack export .
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [☕ Support](#-support)
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+---
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The **international contractor payments platform market** is valued at approximately **$3.89 billion in 2026** (up from $3.42 billion in 2025, growing at >13% CAGR), while standalone contractor payment and AP automation software accounts for ~$1.03–$1.10 billion within the broader **$42.78 billion global HR & payroll software market**.  
+
+The sector exhibits a **hybrid, moderately fragmented structure at the baseline with increasing concentration at the top**: thousands of regional payroll providers and boutique AP tools serve localized tax/banking rails, but a handful of heavily funded global platforms (Intuit QuickBooks, Deel, Gusto, Tipalti, Remote) capture a growing share of cross-border and enterprise spend as companies consolidate onto unified compliance platforms.
+
+---
+
+## 💼 SaaS/Hosted Platforms
 
 | Product | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) | Key Highlights & Best For |
 | :--- | :--- | :--- | :--- | :--- |
@@ -34,34 +46,54 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Wingspan](https://www.wingspan.app/)** | **$10/active 1099 contractor/mo** ($20/active W-2); **$1,000/mo** platform minimum | **No self-serve free trial or free tier** (requires sales demo/evaluation setup; billed per active worker with activity in the cycle) | **~$56M+** est. valuation ($54M raised); **$10M–$50M** est. revenue | Purpose-built for 100+ 1099 rosters, Rate Cards, W-9/TIN validation, and automated 1099 reconciliation/filing. |
 | **[Plane](https://plane.com/)** | **$39/contractor/mo** (International); **$19/employee/mo** (US W-2); **$499/mo** (EOR) | **Free forever HRIS layer ($0/mo)** for team directory & time-off tracking; pay-as-you-go for active payroll/contractor payouts (no timed trial or setup fees) | **Undisclosed** valuation ($6.9M–$11.2M raised); **~$11.9M** est. ARR | W-9/W-8BEN collection, automated 1099-NEC generation & IRS filing, and pre-filing TIN/amount edits. Best for startups. |
 
-## Open-Source GitHub Projects
+---
 
-- **[1099_reconciliation_pipeline](https://github.com/manuel-reyes-ml/1099_reconciliation_pipeline)**  
-  **The most focused open-source pipeline for 1099 reconciliation and correction.** **MIT licensed**, Python/pandas . **Automated ETL** reconciles retirement plan distributions (Relius and Matrix sources) and **generates 1099-R correction files before mailing** . **Cuts manual reconciliation time by up to 95%** and improves data quality . **Pre-mailing review** instead of reactive discovery—lower compliance risk . **Output includes two sheets**: `Correction` (UPDATE_1099) and `Investigate` (INVESTIGATE), with rows appearing in both when applicable . **Regex-based normalization** for SSNs and tax IDs . **Best for finance teams and TPAs** needing to reconcile payment data and generate correction files before 1099 forms are filed—particularly for retirement distributions, but the pattern applies to any 1099 workflow.
+## 🛠️ Open-Source GitHub Projects
 
-- **[ClawQL](https://github.com/danielsmithdevelopment/ClawQL)**  
-  **Open-source payments subledger with a year-end tax evidence pack.** **clawql-payments** provides **money-movement audit** and **accounting-grade export** (CSV/JSON/QB/Xero) . **Tax profile gate**: opt-in enforcement (`CLAWQL_TAX_PROFILE_ENFORCE=1`) blocks high-impact payouts when tax profile is missing . **Year-end tax evidence pack** generates Markdown + JSON evidence under `Payments/tax-evidence/<year>/` . **Critical design principle**: **does not file 1099s**—delegates e-file to Stripe Tax, a CPA, or a banking/HR vertical . **Refuses SSN-like strings** in the payment WORM store to reduce breach blast radius . **Best for developers building payment systems** who want a clean separation between payment audit and tax filing.
+*Sorted by GitHub stars (descending). Note: Open-source projects do not provide licensed money-transmitter payment rails; they handle invoicing, vendor ledgers, payroll workflows, and 1099 reconciliation/evidence.*
 
-### Additional Strong Open-Source Options
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  **Self-hosted invoicing, time tracking, and contractor/client payment management.** Supports Stripe/Stripe Connect, ACH, and multi-currency payouts with automated recurring billing and vendor expense tracking.
 
-- **No open-source payment rails exist** — **Moving money requires money transmitter licenses in each jurisdiction**—a regulatory burden that no open-source project can assume. Stripe Connect, PayPal, and similar platforms provide the rails; open-source tools handle reconciliation, evidence, and workflow around them.
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  **Open-source online accounting software for small businesses and freelancers.** Includes double-entry bookkeeping, vendor/contractor bill tracking, bank reconciliation feeds, and tax reporting.
 
-**Frameworks for building custom systems**: Use **1099_reconciliation_pipeline** to audit payment data and generate correction files before filing, and **ClawQL** as a reference for separating payment audit from tax filing responsibility. For the actual money movement and 1099 submission, commercial platforms (Gusto, Plane, QuickBooks) remain necessary.
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **Open-source HR and payroll suite built on the Frappe framework.** Handles employee/contractor onboarding, expense claims, localized payroll processing, and tax deduction structures.
 
-## How to Contribute
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+  **Lightweight open-source invoicing and quoting application built on Symfony.** Supports online payments via Stripe, client/vendor portals, and automated payment tracking.
 
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+- **[ClawQL](https://github.com/danielsmithdevelopment/ClawQL)** [![GitHub stars](https://img.shields.io/github/stars/danielsmithdevelopment/ClawQL?style=social&color=white)](https://github.com/danielsmithdevelopment/ClawQL/stargazers)  
+  **Open-source payments subledger with a year-end tax evidence pack.** `clawql-payments` provides money-movement audit, accounting-grade export (CSV/JSON/QB/Xero), and a tax profile gate (`CLAWQL_TAX_PROFILE_ENFORCE=1`). Refuses SSN-like strings in the WORM store to reduce breach blast radius.
 
-Star the repo if you find it useful!
+- **[1099_reconciliation_pipeline](https://github.com/manuel-reyes-ml/1099_reconciliation_pipeline)** [![GitHub stars](https://img.shields.io/github/stars/manuel-reyes-ml/1099_reconciliation_pipeline?style=social&color=white)](https://github.com/manuel-reyes-ml/1099_reconciliation_pipeline/stargazers)  
+  **Focused open-source ETL pipeline for 1099 reconciliation and correction.** MIT licensed (Python/pandas); reconciles distribution sources, normalizes tax IDs via regex, and generates pre-mailing `Correction` and `Investigate` sheets.
 
-## Disclaimer
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-- Contractor payment platforms handle sensitive tax IDs (SSNs, EINs) and bank details; enforce encryption at rest and in transit, and **never store raw SSNs in payment audit logs**—ClawQL explicitly refuses SSN-like strings in its WORM store for this reason .
-- **The 2026 1099-NEC threshold is $2,000, up from $600** . **Payment rails and 1099 filing are separate concerns.** **Gusto's Contractor Only plan** is the cheapest domestic option with 1099 filing included . **Plane charges $39/contractor/month** but handles W-9 collection and IRS filing automatically . **Wingspan's $10/MAP model with $1,000 minimum** is designed for high-volume contractor rosters and includes 1099 filing in the MAP fee . **QuickBooks offers unlimited 1099 e-filing** on its Contractor Payments plan . **Open-source options do not provide payment rails**—they handle reconciliation and evidence. **Validate whether you need managed payments and filing (Gusto, Plane, Wingspan) or self-hosted reconciliation around an existing payment provider (1099_reconciliation_pipeline, ClawQL)** before committing.
+- Contractor payment platforms handle sensitive tax IDs (SSNs, EINs) and bank details; enforce encryption at rest and in transit, and **never store raw SSNs in payment audit logs**—ClawQL explicitly refuses SSN-like strings in its WORM store for this reason.
+- **The 2026 1099-NEC threshold is $2,000, up from $600.** **Payment rails and 1099 filing are separate concerns.** Validate whether you need managed payments and filing (QuickBooks, Deel, Gusto, Plane, Wingspan) or self-hosted reconciliation around an existing payment provider (Invoice Ninja, Akaunting, ClawQL) before committing.
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Contractor-Payments-1099-Filing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Contractor-Payments-1099-Filing&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for visiting **Awesome Contractor Payments & 1099 Filing**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with finance teams, founders, and developers
+
+You can also support ongoing maintenance and open-source curation by buying me a coffee via **[GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**! ☕💖
 
 ---
 
