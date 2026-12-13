@@ -50,24 +50,24 @@ The sector exhibits a **hybrid, moderately fragmented structure at the baseline 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Note: Open-source projects do not provide licensed money-transmitter payment rails; they handle invoicing, vendor ledgers, payroll workflows, and 1099 reconciliation/evidence.*
+*Sorted by GitHub_Stars (descending). Note: Open-source projects do not provide licensed money-transmitter payment rails; they handle invoicing, vendor ledgers, payroll workflows, and 1099 reconciliation/evidence.*
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   **Self-hosted invoicing, time tracking, and contractor/client payment management.** Supports Stripe/Stripe Connect, ACH, and multi-currency payouts with automated recurring billing and vendor expense tracking.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   **Open-source online accounting software for small businesses and freelancers.** Includes double-entry bookkeeping, vendor/contractor bill tracking, bank reconciliation feeds, and tax reporting.
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **Open-source HR and payroll suite built on the Frappe framework.** Handles employee/contractor onboarding, expense claims, localized payroll processing, and tax deduction structures.
 
-- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub_Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
   **Lightweight open-source invoicing and quoting application built on Symfony.** Supports online payments via Stripe, client/vendor portals, and automated payment tracking.
 
-- **[ClawQL](https://github.com/danielsmithdevelopment/ClawQL)** [![GitHub stars](https://img.shields.io/github/stars/danielsmithdevelopment/ClawQL?style=social&color=white)](https://github.com/danielsmithdevelopment/ClawQL/stargazers)  
+- **[ClawQL](https://github.com/danielsmithdevelopment/ClawQL)** [![GitHub_Stars](https://img.shields.io/github/stars/danielsmithdevelopment/ClawQL?style=social&color=white)](https://github.com/danielsmithdevelopment/ClawQL/stargazers)  
   **Open-source payments subledger with a year-end tax evidence pack.** `clawql-payments` provides money-movement audit, accounting-grade export (CSV/JSON/QB/Xero), and a tax profile gate (`CLAWQL_TAX_PROFILE_ENFORCE=1`). Refuses SSN-like strings in the WORM store to reduce breach blast radius.
 
-- **[1099_reconciliation_pipeline](https://github.com/manuel-reyes-ml/1099_reconciliation_pipeline)** [![GitHub stars](https://img.shields.io/github/stars/manuel-reyes-ml/1099_reconciliation_pipeline?style=social&color=white)](https://github.com/manuel-reyes-ml/1099_reconciliation_pipeline/stargazers)  
+- **[1099_reconciliation_pipeline](https://github.com/manuel-reyes-ml/1099_reconciliation_pipeline)** [![GitHub_Stars](https://img.shields.io/github/stars/manuel-reyes-ml/1099_reconciliation_pipeline?style=social&color=white)](https://github.com/manuel-reyes-ml/1099_reconciliation_pipeline/stargazers)  
   **Focused open-source ETL pipeline for 1099 reconciliation and correction.** MIT licensed (Python/pandas); reconciles distribution sources, normalizes tax IDs via regex, and generates pre-mailing `Correction` and `Investigate` sheets.
 
 ---
